@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Caply | Inicio</title>
+
+  <!-- Bootstrap (solo para componentes) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="assets/estilos/estilos.css" />
+</head>
+<body>
+  <!-- ================= HEADER ================= -->
+  <header>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <img src="assets/imagenes/logocaply.png" alt="Caply" width="28" height="28"> Caply
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div id="navMain" class="collapse navbar-collapse">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="pages/quienessomos.html">Quiénes somos</a></li>
+            <li class="nav-item"><a class="nav-link" href="pages/contacto.html">Contacto</a></li>
+            <li class="nav-item">
+              <button class="btn btn-primary ms-lg-2" data-bs-toggle="modal" data-bs-target="#demoModal">Ver demo</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ================= MAIN ================= -->
+  <main class="page">
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="hero__content">
+        <h1>Capacitaciones centralizadas, sin enredos</h1>
+        <p>Procedimientos, instructivos y tutoriales en un solo lugar para tu equipo.</p>
+        <a class="btn-cta" href="pages/contacto.html">Empezar ahora</a>
+      </div>
+      <picture class="hero__media">
+        <img src="assets/imagenes/imgcaply.png" alt="Ilustración Caply">
+      </picture>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section class="container features">
+      <h2>Lo que vas a lograr</h2>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-body">
+            <h3 class="card-title">Todo en un lugar</h3>
+            <p class="card-text">Centralizá material y evitá archivos sueltos.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3 class="card-title">Aprendizaje claro</h3>
+            <p class="card-text">Pasos simples, videos y checklists reutilizables.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3 class="card-title">Ahorro de tiempo</h3>
+            <p class="card-text">Menos preguntas repetidas, más foco en el trabajo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+<!-- ================= PROBLEMA ================= -->
+<section class="container section">
+  <h2>El problema que resolvemos</h2>
+  <div class="grid-3 problems">
+    <article class="box">
+      <h3>Información dispersa</h3>
+      <p>Procedimientos en mails, carpetas y chats. Nadie sabe cuál es la última versión.</p>
+    </article>
+    <article class="box">
+      <h3>Capacitaciones lentas</h3>
+      <p>Onboarding largo y preguntas repetidas por falta de un lugar único.</p>
+    </article>
+    <article class="box">
+      <h3>Errores evitables</h3>
+      <p>Pasos mal ejecutados por no tener instructivos claros y a mano.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ================= CÓMO FUNCIONA ================= -->
+<section class="container section alt">
+  <h2>¿Cómo funciona Caply?</h2>
+  <div class="grid-3 steps">
+    <article class="step">
+      <span class="step__num">1</span>
+      <h3>Cargá tu contenido</h3>
+      <p>Subí procedimientos, videos, PDFs y checklists por tema.</p>
+    </article>
+    <article class="step">
+      <span class="step__num">2</span>
+      <h3>Organizá y compartí</h3>
+      <p>Ordená por áreas y dejá todo listo para tu equipo.</p>
+    </article>
+    <article class="step">
+      <span class="step__num">3</span>
+      <h3>Capacitá en minutos</h3>
+      <p>Accedé desde cualquier dispositivo. Todo en un solo lugar.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ================= FUNCIONALIDADES CLAVE ================= -->
+<section class="container section">
+  <h2>Funcionalidades clave</h2>
+  <ul class="feature-list">
+    <li><span class="pill">Instructivos paso a paso</span></li>
+    <li><span class="pill">Videos y PDFs embebidos</span></li>
+    <li><span class="pill">Checklists reutilizables</span></li>
+    <li><span class="pill">Secciones por área/equipo</span></li>
+    <li><span class="pill">Búsqueda rápida</span></li>
+    <li><span class="pill">Acceso desde mobile</span></li>
+  </ul>
+</section>
+
+<!-- ================= PARA QUIÉN ES ================= -->
+<section class="container section alt">
+  <h2>¿Para quién es?</h2>
+  <div class="grid-3">
+    <article class="box">
+      <h3>RR. HH. / Onboarding</h3>
+      <p>Plan de inducción, normas internas y procesos base.</p>
+    </article>
+    <article class="box">
+      <h3>Ventas / Atención</h3>
+      <p>Guiones, respuestas frecuentes y flujos de trabajo.</p>
+    </article>
+    <article class="box">
+      <h3>Operaciones</h3>
+      <p>Procedimientos estándar (SOP), calidad y seguridad.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ================= PLANES ================= -->
+<section class="container section">
+  <h2>Planes</h2>
+  <div class="grid-2">
+    <article class="price-card">
+      <h3>Gratis</h3>
+      <p class="price">$0 / mes</p>
+      <ul>
+        <li>Hasta 5 instructivos</li>
+        <li>Archivos básicos</li>
+        <li>Soporte por email</li>
+      </ul>
+      <a class="btn-cta" href="pages/contacto.html">Empezar</a>
+    </article>
+    <article class="price-card">
+      <h3>Pro</h3>
+      <p class="price">$ — </p>
+      <ul>
+        <li>Instructivos ilimitados</li>
+        <li>Videos y PDFs embebidos</li>
+        <li>Roles y secciones por área</li>
+      </ul>
+      <a class="btn-cta" href="pages/contacto.html">Solicitar demo</a>
+    </article>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="container section alt">
+  <h2>Preguntas frecuentes</h2>
+  <details class="faq">
+    <summary>¿Puedo migrar lo que ya tengo en Drive?</summary>
+    <p>Sí. Podés vincular o embeber archivos para mantener todo organizado por tema.</p>
+  </details>
+  <details class="faq">
+    <summary>¿Necesito instalar algo?</summary>
+    <p>No. Caply es web y accesible desde desktop y mobile.</p>
+  </details>
+  <details class="faq">
+    <summary>¿Tiene versión gratuita?</summary>
+    <p>Contamos con un plan Free con funciones esenciales para comenzar.</p>
+  </details>
+</section>
+
+<!-- ================= CTA FINAL ================= -->
+<section class="container section cta-final">
+  <h2>¿Listo para ordenar tus capacitaciones?</h2>
+  <p>Hablemos y te mostramos cómo arrancar en minutos.</p>
+  <a class="btn-cta" href="pages/contacto.html">Contactar ahora</a>
+</section>
+
+    <!-- MODAL -->
+    <div class="modal fade" id="demoModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h4 class="modal-title">Demo rápida</h4>
+            <button class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">
+            Mirá en 60 segundos cómo organizar capacitaciones sin dolores de cabeza.
+          </div>
+          <div class="modal-footer">
+            <a class="btn btn-primary" href="pages/quienessomos.html">Saber más</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <p>© 2025 Caply</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
