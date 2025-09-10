@@ -1,0 +1,41 @@
+@use "./_variables" as *;
+
+// Botón CTA
+.btn-cta {
+  display: inline-block;
+  background: $primary; color: #fff;
+  padding: 12px 18px; border-radius: 10px; text-decoration: none;
+  transition: background .3s;
+
+  &:hover { background: #1555b0; }
+}
+
+// EXTEND base-card para reutilizar estilo de tarjeta
+%base-card {
+  background: #fff;
+  border: 1px solid $border;
+  border-radius: 12px;
+  padding: $space-4;
+}
+
+// Reutilización
+.card       { @extend %base-card; }
+.box        { @extend %base-card; }
+.price-card { @extend %base-card; border-radius: 16px; padding: 20px; text-align: center; }
+
+.price-card {
+  .price {
+    font-size: 1.6rem; font-weight: 700; color: $primary; margin: 6px 0 12px;
+  }
+  ul {
+    list-style: none; padding: 0; margin: 0 0 12px;
+
+    li {
+      margin: 4px 0;
+      &::before { content: "- "; color: $text; } // guiones como pediste
+    }
+  }
+}
+
+// FAQ
+.faq { @extend %base-card; padding: 12px 14px; margin: 10px 0; text-align: center; }

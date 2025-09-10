@@ -1,0 +1,43 @@
+@use "./variables" as *;
+@use "mixins";
+
+// Quiénes somos – Team
+.team {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* más ancho */
+  gap: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+  justify-items: center;
+
+  .member {
+    width: 100%; max-width: 320px; text-align: center;
+    background: #fff; border: 1px solid $border; border-radius: 12px; padding: 16px;
+
+    img { width: 100px; height: 100px; object-fit: cover; border-radius: 50%; margin-bottom: 12px; }
+    h3 { margin: 8px 0 4px; color: $primary; }
+  }
+}
+
+// Propuesta
+.propuesta {
+  text-align: center; background: $muted; border-radius: 16px; padding: 32px 20px;
+
+  p { max-width: 700px; margin: 0 auto 20px; text-align: center; }
+}
+
+// Formularios (contacto)
+.form{
+  border: 1px solid $border;
+  border-radius: 12px;
+  padding: 18px;
+  background: #fff;
+  display: flex; flex-direction: column; gap: 12px;
+
+  label { font-weight: 600; display: flex; flex-direction: column; gap: 6px; }
+  input, textarea { border: 1px solid $border; border-radius: 10px; padding: 10px 12px; font: inherit; }
+}
+.info {
+  details { border: 1px solid $border; border-radius: 12px; padding: 12px; background: #fff; margin: 10px 0; }
+}
+

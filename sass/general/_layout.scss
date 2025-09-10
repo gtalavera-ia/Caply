@@ -1,0 +1,35 @@
+@use "./_variables" as *;
+@use "mixins";
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: $space-6;
+  padding: $space-7 0;
+
+  .hero__content {
+    h1 { font-size: clamp(28px, 4vw, 44px); margin: 0 0 $space-2; }
+    p  { font-size: 18px; margin: 0 0 $space-3; color: #444; }
+  }
+  .hero__media { justify-self: end; }
+
+  @include mixins.mq($bp-md) {
+    grid-template-columns: 1fr; text-align: center;
+    .hero__media { justify-self: center; }
+  }
+}
+
+// Grillas reusables generales (no index)
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.grid-2 { display: grid; grid-template-columns: 1.2fr 1fr; gap: $space-6 - 8; } // 24px
+
+.card.simple { border: 1px solid $border; border-radius: 12px; padding: $space-4; background: #fff; }
+
+// Subheader
+.subheader {
+  padding: $space-5 0; background: $muted; border-bottom: 1px solid $border;
+
+  .back { margin-left: clamp(4%, 4vw, 20px); text-decoration: none; color: $primary; }
+  h1 { text-align: center; margin: 8px 0 0; }
+}

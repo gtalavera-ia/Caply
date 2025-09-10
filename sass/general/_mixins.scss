@@ -1,0 +1,34 @@
+@use "./variables" as *;
+
+// Contenedor centrado
+@mixin container {
+  width: min(#{$container-max}, 92%);
+  margin-inline: auto;
+}
+
+// Media query helper
+@mixin mq($width) {
+  @media (max-width: $width) {
+    @content;
+  }
+}
+
+// Flex grid centrada para secciones del index
+@mixin section-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-6 - 8; // 24px
+  justify-content: center;
+  align-items: stretch;
+
+  > * {
+    flex: 0 1 320px;
+    max-width: 360px;
+    width: 100%;
+    text-align: center;
+  }
+
+  @include mq($bp-md) {
+    > * { flex-basis: 100%; max-width: 100%; }
+  }
+}

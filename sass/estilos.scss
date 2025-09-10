@@ -1,1 +1,15 @@
+/*Comentarios css*/
 
+@use "./general/_variables";
+@use "./general/_mixins";
+@use "./general/_animations";
+@use "./general/_base";
+@use "./general/_layout";
+@use "./general/_components";
+@use "./general/_sections";
+@use "./general/_pages";
+
+/* Páginas */
+@use "./pages/index";     
+@use "./pages/contacto";  
+@use "./pages/quienessomos"; 
